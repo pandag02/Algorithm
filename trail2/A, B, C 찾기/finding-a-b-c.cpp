@@ -14,15 +14,12 @@ int main() {
     a = arr[0];
     b = arr[1];
 
-    for(int i = 2; i < 7; i++){
-        if(arr[i] < a+b){
-            c = arr[i];
-            break;
-        }else{
-            c=arr[i+1];
-            break;
-        }
-    } 
+    if(arr[2] < a+b){
+        c = arr[2];
+    }else{
+        c=arr[3];
+    }
+    
     cout << a << " " << b << " " << c;
 
     return 0;
